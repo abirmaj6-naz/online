@@ -1,6 +1,7 @@
 <section xml:id="sec-10-2parametric-questions">
-  <exercises xml:id="parametric-curves">
   <title>10.2 Parametric Equations</title>
+
+  <exercises xml:id="parametric-curves">
 
   <!-- <introduction>
     <p>The following exercises review key conceptual ideas from Section 10.2 on parametric equations, including identifying the curve, 
@@ -8,7 +9,8 @@
   </introduction> -->
 
 
-  <exercise xml:id="ex-parametric-conceptual-2">
+  <!-- <exercise xml:id="ex-parametric-conceptual-2">
+    <title>Exercise 1</title>
     <statement>
       <p>Which parametric equations trace the line segment from <m>(0,1)</m> to <m>(2,5)</m> along the line <m>y=2x+1</m>?</p>
       </statement>
@@ -34,13 +36,14 @@
           </statement>
         </choice>
       </choices>
-<!--    </statement> -->
-    <solution>
+    </statement> -->
+    <!-- <solution>
       <p>The equations <m>x=t</m> and <m>y=2t+1</m> produce <m>y=2x+1</m>. 
         When <m>t=0</m>, the point is <m>(0,1)</m>, and when <m>t=2</m>, the point is <m>(2,5)</m>. 
-        The other options either trace a larger portion, the wrong segment, or not the full segment in the intended way.</p>
+        The other options either trace a larger portion, the wrong segment, 
+        or not the full segment in the intended way.</p>
     </solution>
-  </exercise>
+  </exercise> -->
 
   <exercise xml:id="ex-parametric-conceptual-3">
     <statement>
@@ -73,7 +76,7 @@
       </statement>
       <choices>
         <choice correct="no">
-          <statement><p>The curve is a parabola traced exactly once from left to right.</p></statement>
+          <statement><p>The curve is part of a parabola traced exactly once from left to right.</p></statement>
         </choice>
         <choice correct="yes">
           <statement><p>The curve is part of a sideways parabola, and some <m>x</m>-values occur more than once.</p></statement>
@@ -89,11 +92,12 @@
     <solution>
       <p>Since <m>t=y-1</m>, substituting into <m>x=t^2</m> gives <m>x=(y-1)^2</m>, a sideways parabola. Because <m>x=t^2</m>, the same <m>x</m>-value occurs for both positive and negative values of <m>t</m>.</p>
     </solution>
-  </exercise>
+  </exercise> -->
 
   <exercise xml:id="ex-parametric-conceptual-5">
     <statement>
-      <p>Suppose <m>x(t)</m> is increasing and <m>y(t)</m> is decreasing on an interval. What can be concluded about the motion of the particle on that interval?</p>
+      <p>Suppose <m>x(t)</m> is increasing and <m>y(t)</m> is decreasing on an interval. 
+        What can be concluded about the motion of the particle <m>(x(t), y(t))</m> on that interval?</p>
       </statement>
       <choices>
         <choice correct="no">
@@ -118,7 +122,7 @@
     </solution>
   </exercise>
 
-  <exercise xml:id="ex-parametric-conceptual-6">
+  <!-- <exercise xml:id="ex-parametric-conceptual-6">
     <statement>
       <p>Which of the following parametrizations traces the line <m>y=3x-2</m> in the direction from left to right?</p>
       </statement>
@@ -140,7 +144,7 @@
     <solution>
       <p>The first option gives <m>y=3x-2</m> and as <m>t</m> increases, <m>x=t</m> increases, so the motion is left to right. The second option traces the same line but with reversed direction. The other options do not trace the entire line in a simple one-pass left-to-right way.</p>
     </solution>
-  </exercise>
+  </exercise> -->
 
   <exercise xml:id="ex-parametric-conceptual-7">
     <statement>
@@ -175,7 +179,7 @@
     </statement>
       <choices>
         <choice correct="no">
-           <statement><p><m>y=x^2</m>, for all real <m>x</m></p> </statement>
+           <statement><p><m>y=x^2</m>, with <m>x\ge 0</m></p> </statement>
         </choice>
         <choice correct="yes">
            <statement><p><m>y=x^2</m>, with <m>y\ge 0</m></p> </statement>
@@ -189,7 +193,8 @@
       </choices>
     <solution>
        <statement>
-      <p>Since <m>x=t^3</m>, we have <m>x^2=t^6=y</m>. Thus the curve satisfies <m>y=x^2</m>. Because squares are nonnegative, <m>y\ge 0</m>, which is consistent with the parabola.</p>
+      <p>Since <m>x=t^3</m>, we have <m>x^2=t^6=y</m>. Thus the curve satisfies <m>y=x^2</m>. 
+        Because squares are nonnegative, <m>y\ge 0</m>, which is consistent with the parabola.</p>
        </statement>
     </solution>
   </exercise>
@@ -239,7 +244,8 @@
       </choices>
     <solution>
        <statement>
-      <p>At <m>t=0</m>, the point is <m>(1,0)</m>. At <m>t=\pi/2</m>, the point is <m>(0,1)</m>. At <m>t=\pi</m>, the point is <m>(-1,0)</m>. Thus the motion follows the upper semicircle counterclockwise.</p>
+      <p>At <m>t=0</m>, the point is <m>(1,0)</m>. At <m>t=\pi/2</m>, the point is <m>(0,1)</m>.
+         At <m>t=\pi</m>, the point is <m>(-1,0)</m>. Thus the motion follows the upper semicircle counterclockwise.</p>
        </statement>
     </solution>
   </exercise>
@@ -387,78 +393,6 @@
   </solution>
 </exercise>
 
-<!-- <exercise label="parametric-multiple-choice-multiple-answers-reset" xml:id="ex-parametric-mcaa-1">
-  <title>Parametric Curve, Multiple Answers with Reset</title>
-  <statement>
-    <p>
-      A particle moves according to <m>x=t^2</m> and <m>y=t^2</m> for <m>-2\le t&lt;2</m>.
-      Select all true statements about the curve and the motion of the particle.
-    </p>
-  </statement>
-  <choices>
-    <choice correct="yes">
-      <statement>
-        <p>
-          Every point traced by the particle lies on the line <m>y=x</m>.
-        </p>
-      </statement>
-      <feedback>
-        <p>Correct. Since <m>x=t^2</m> and <m>y=t^2</m>, we always have <m>y=x</m>.</p>
-      </feedback>
-    </choice>
-    <choice correct="yes">
-      <statement>
-        <p>The particle traces the line segment from <m>(0,0)</m> to <m>(4,4)</m>.</p>
-      </statement>
-      <feedback>
-        <p>Correct. <m>t^2</m> ranges from 0 to 4, giving exactly that line segment.</p>
-      </feedback>
-    </choice>
-    <choice correct="yes">
-      <statement>
-        <p>The particle starts at <m>(4,4)</m>, moves to <m>(0,0)</m>, then retraces toward <m>(4,4)</m>.</p>
-      </statement>
-      <feedback>
-        <p>Correct. Motion follows <m>t=-2 \to 0 \to 2^-</m>.</p>
-      </feedback>
-    </choice>
-    <choice correct="yes">
-      <statement>
-        <p>Most points on the curve are traced twice.</p>
-      </statement>
-      <feedback>
-        <p>Correct. Both <m>t</m> and <m>-t</m> map to the same point for most values.</p>
-      </feedback>
-    </choice>
-    <choice>
-      <statement>
-        <p>The parametric equations trace an arc of the parabola <m>y=x^2</m>.</p>
-      </statement>
-      <feedback>
-        <p>False. Eliminating the parameter gives <m>y=x</m>, a line, not a parabola.</p>
-      </feedback>
-    </choice>
-    <choice>
-      <statement>
-        <p>The particle traces the entire line <m>y=x</m>.</p>
-      </statement>
-      <feedback>
-        <p>False. Only the segment from <m>(0,0)</m> to <m>(4,4)</m> is traced.</p>
-      </feedback>
-    </choice>
-  </choices>
-  <hint>
-    <p>Eliminate the parameter and consider both the geometric curve and direction of motion.</p>
-  </hint>
-  <solution>
-    <p>
-      Since <m>x=t^2</m> and <m>y=t^2</m>, we get <m>y=x</m>. The range of <m>t^2</m> is [0,4], 
-      so the particle traces the line segment from <m>(0,0)</m> to <m>(4,4)</m>, 
-      starting at <m>(4,4)</m> and retracing back after <m>t=0</m>.
-    </p>
-  </solution>
-</exercise> -->
-
 
 
 <exercise xml:id="matching-parametric-distractors" label="matching-parametric-concepts-with-distractors">
@@ -487,7 +421,7 @@
     </match>
     <match>
       <premise order="3"><m>x=t, y=t^2<m>, </m>-2 ≤ t ≤ 2</m></premise>
-      <response>Parabola opening upward from (-2,4) to (2,4)</response>
+      <response>Parabola opening upward from (-2,2) to (2,2)</response>
     </match>
     <match>
       <premise order="4"><m>x=2cos(t), y=3sin(t)</m>, <m>0 ≤ t ≤ 2π</m></premise>
