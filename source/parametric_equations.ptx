@@ -3,49 +3,16 @@
 
   <exercises xml:id="parametric-curves">
 
-  <!-- <introduction>
-    <p>The following exercises review key conceptual ideas from Section 10.2 on parametric equations, including identifying the curve, 
-      determining direction of motion, recognizing repeated tracing, and comparing different parametrizations of the same geometric object.</p>
-  </introduction> -->
+  <introduction>
+    <p>The following exercises review ideas from Section 10.2 on parametric equations, including identifying the curve, 
+      determining direction of motion, recognizing repeated tracing, 
+      and comparing different parametrizations of the same geometric object.
+    </p>
+  </introduction>
 
 
-  <!-- <exercise xml:id="ex-parametric-conceptual-2">
-    <title>Exercise 1</title>
-    <statement>
-      <p>Which parametric equations trace the line segment from <m>(0,1)</m> to <m>(2,5)</m> along the line <m>y=2x+1</m>?</p>
-      </statement>
-      <choices>
-        <choice correct="yes">
-          <statement>
-          <p><m>x=t,\ y=2t+1,\ 0\le t\le 2</m></p>
-          </statement>
-        </choice>
-        <choice correct="no">
-          <statement>
-          <p><m>x=2t,\ y=4t+1,\ 0\le t\le 2</m></p>
-          </statement>
-        </choice>
-        <choice correct="no">
-          <statement>
-          <p><m>x=t,\ y=2t+1,\ -1\le t\le 1</m></p>
-          </statement>
-        </choice>
-        <choice correct="no">
-          <statement>
-          <p><m>x=t^2,\ y=2t^2+1,\ 0\le t\le 2</m></p>
-          </statement>
-        </choice>
-      </choices>
-    </statement> -->
-    <!-- <solution>
-      <p>The equations <m>x=t</m> and <m>y=2t+1</m> produce <m>y=2x+1</m>. 
-        When <m>t=0</m>, the point is <m>(0,1)</m>, and when <m>t=2</m>, the point is <m>(2,5)</m>. 
-        The other options either trace a larger portion, the wrong segment, 
-        or not the full segment in the intended way.</p>
-    </solution>
-  </exercise> -->
-
-  <exercise xml:id="ex-parametric-conceptual-3">
+  <exercise xml:id="ex-parametric-conceptual-1">
+    <title> Exercise: Around the Circle</title>
     <statement>
       <p>A particle moves according to <m>x=\cos t</m>, <m>y=\sin t</m>, for <m>0\le t\le 4\pi</m>. 
         How many times is the unit circle traced?</p>
@@ -64,13 +31,14 @@
       <statement>    <p>Four times</p> </statement>
         </choice>
       </choices>
-<!--    </statement> -->
     <solution>
-      <p>The parametrization <m>x=\cos t,\ y=\sin t</m> completes one full revolution when <m>t</m> runs from <m>0</m> to <m>2\pi</m>. Since the interval is <m>0\le t\le 4\pi</m>, the circle is traced twice.</p>
+      <p>The parametrization <m>x=\cos t,\ y=\sin t</m> completes one full revolution when <m>t</m> runs from <m>0</m> to <m>2\pi</m>. 
+        Since the interval is <m>0\le t\le 4\pi</m>, the circle is traced twice.</p>
     </solution>
   </exercise>
 
-  <exercise xml:id="ex-parametric-conceptual-4">
+  <exercise xml:id="ex-parametric-conceptual-2">
+    <title>Exercise: What is this curve?</title>
     <statement>
       <p>Consider the parametric equations <m>x=t^2</m>, <m>y=t+1</m>, for <m>-2\le t\le 2</m>. Which statement is true?</p>
       </statement>
@@ -88,13 +56,15 @@
           <statement><p>The curve is the entire parabola <m>y=x^2</m>.</p></statement>
         </choice>
       </choices>
-    <!-- </statement> -->
     <solution>
-      <p>Since <m>t=y-1</m>, substituting into <m>x=t^2</m> gives <m>x=(y-1)^2</m>, a sideways parabola. Because <m>x=t^2</m>, the same <m>x</m>-value occurs for both positive and negative values of <m>t</m>.</p>
+      <p>Since <m>t=y-1</m>, substituting into <m>x=t^2</m> gives <m>x=(y-1)^2</m>, a sideways parabola. 
+        Because <m>x=t^2</m>, the same <m>x</m>-value occurs for both positive and negative values of <m>t</m>.</p>
     </solution>
   </exercise> -->
 
-  <exercise xml:id="ex-parametric-conceptual-5">
+  <exercise xml:id="ex-parametric-conceptual-3">
+    <title>Exercise: No Direction home</title>
+    
     <statement>
       <p>Suppose <m>x(t)</m> is increasing and <m>y(t)</m> is decreasing on an interval. 
         What can be concluded about the motion of the particle <m>(x(t), y(t))</m> on that interval?</p>
@@ -118,35 +88,15 @@
         </choice>
       </choices>
     <solution>
-      <p>If <m>x(t)</m> is increasing, then the particle moves to the right. If <m>y(t)</m> is decreasing, then the particle moves downward. This does not imply the path is a straight line.</p>
+      <p>If <m>x(t)</m> is increasing, then the particle moves to the right. If <m>y(t)</m> is decreasing, then the particle moves downward. 
+        This does not imply the path is a straight line.</p>
     </solution>
   </exercise>
 
-  <!-- <exercise xml:id="ex-parametric-conceptual-6">
-    <statement>
-      <p>Which of the following parametrizations traces the line <m>y=3x-2</m> in the direction from left to right?</p>
-      </statement>
-      <choices>
-        <choice correct="yes">
-           <statement><p><m>x=t,\ y=3t-2</m>, where <m>t</m> increases</p> </statement>
-        </choice>
-        <choice correct="no">
-           <statement><p><m>x=-t,\ y=-3t-2</m>, where <m>t</m> increases</p></statement>
-        </choice>
-        <choice correct="no">
-           <statement><p><m>x=t^2,\ y=3t^2-2</m>, where <m>t</m> increases</p> </statement>
-        </choice>
-        <choice correct="no">
-           <statement><p><m>x=\sin t,\ y=3\sin t-2</m>, for all real <m>t</m></p> </statement>
-        </choice>
-      </choices>
-    
-    <solution>
-      <p>The first option gives <m>y=3x-2</m> and as <m>t</m> increases, <m>x=t</m> increases, so the motion is left to right. The second option traces the same line but with reversed direction. The other options do not trace the entire line in a simple one-pass left-to-right way.</p>
-    </solution>
-  </exercise> -->
 
-  <exercise xml:id="ex-parametric-conceptual-7">
+  <exercise xml:id="ex-parametric-conceptual-4">
+    <title>Exercise: Select the correct statement</title>
+    
     <statement>
       <p>Two parametrizations are given:</p>
       <p><m>x=\cos t,\ y=\sin t,\ 0\le t\le 2\pi</m></p>
@@ -173,7 +123,8 @@
     </solution>
   </exercise>
 
-  <exercise xml:id="ex-parametric-conceptual-8">
+  <exercise xml:id="ex-parametric-conceptual-5">
+    <title>Exercise: Find the Cartesian Equation</title>
     <statement>
       <p>A parametric curve is given by <m>x=t^3</m>, <m>y=t^6</m>. Which Cartesian equation describes the curve?</p>
     </statement>
@@ -199,7 +150,8 @@
     </solution>
   </exercise>
 
-  <exercise xml:id="ex-parametric-conceptual-9">
+  <exercise xml:id="ex-parametric-conceptual-6">
+    <title>Exercise: Best in show</title>
     <statement>
       <p>Which statement best explains why two different parametric equations can describe the same geometric curve?</p>
     </statement>
@@ -208,25 +160,35 @@
            <statement><p>Because parametric equations always produce infinitely many different curves.</p> </statement>
         </choice>
         <choice correct="yes">
-           <statement><p>Different functions of the parameter can produce the same set of points, possibly with different speeds or directions.</p> </statement>
+           <statement><p>
+            Different functions of the parameter can produce the same set of points, possibly with different speeds or directions.
+           </p> </statement>
         </choice>
         <choice correct="no">
            <statement><p>Because every Cartesian equation has only one possible parametrization.</p> </statement>
         </choice>
         <choice correct="no">
-           <statement><p>Because changing the parameter always changes the geometric shape of the curve.</p> </statement>
+           <statement><p>
+            Because changing the parameter always changes the geometric shape of the curve.
+          </p> </statement>
         </choice>
       </choices>
     <solution>
        <statement>
-      <p>A parametric curve is determined by the set of points traced and how they are traced. Different choices of parameter can produce the same set of points while changing orientation, speed, or how often the curve is retraced.</p>
+      <p>
+        A parametric curve is determined by the set of points traced and how they are traced. 
+        Different choices of parameter can produce the same set of points while changing orientation, 
+        speed, or how often the curve is retraced.
+      </p>
        </statement>
     </solution>
   </exercise>
 
-  <exercise xml:id="ex-parametric-conceptual-10">
+  <exercise xml:id="ex-parametric-conceptual-7">
+    <title>Exercise: Correct Description</title>
     <statement>
-      <p>A particle moves according to <m>x=\cos t</m>, <m>y=\sin t</m>, for <m>0\le t\le \pi</m>. Which description is correct?</p>
+      <p>A particle moves according to <m>x=\cos t</m>, <m>y=\sin t</m>, for <m>0\le t\le \pi</m>. 
+        Which description is correct?</p>
     </statement>
       <choices>
         <choice correct="no">
@@ -250,51 +212,9 @@
     </solution>
   </exercise>
 
-<!-- <exercise xml:id="ex-parametric-conceptual-mc-1">
-  <statement>
-    <p>A particle moves according to <m>x=t^2</m>, <m>y=t^2</m>, for <m>-2\le t&lt;2</m>. Which statement is true?</p>
-  </statement>
-  <choices>
-    <choice correct="no">
-      <statement>
-        <p>The particle traces the entire line <m>y=x</m> exactly once.</p>
-      </statement>
-      <feedback>
-        <p>The equations satisfy <m>y=x</m>, but only for values produced by <m>t^2</m>, so only a portion of the line is traced.</p>
-      </feedback>
-    </choice>
-    <choice correct="yes">
-      <statement>
-        <p>The particle traces the line segment on <m>y=x</m> from <m>(4,4)</m> to <m>(0,0)</m>, then retraces it back to <m>(4,4)</m>.</p>
-      </statement>
-      <feedback>
-        <p>Correct. Since <m>x=t^2</m> and <m>y=t^2</m>, the curve lies on <m>y=x</m> with <m>0\le x\le 4</m>. As <m>t</m> increases from <m>-2</m> to <m>0</m>, the motion goes from <m>(4,4)</m> to <m>(0,0)</m>; then from <m>0</m> to values just less than <m>2</m>, it retraces the segment back toward <m>(4,4)</m>.</p>
-      </feedback>
-    </choice>
-    <choice correct="no">
-      <statement>
-        <p>The particle traces the line segment on <m>y=x</m> from <m>(0,0)</m> to <m>(4,4)</m> exactly once.</p>
-      </statement>
-      <feedback>
-        <p>The segment is traced more than once because positive and negative values of <m>t</m> produce the same point.</p>
-      </feedback>
-    </choice>
-    <choice correct="no">
-      <statement>
-        <p>The particle traces only the single point <m>(0,0)</m>.</p>
-      </statement>
-      <feedback>
-        <p>Because <m>t^2</m> ranges from <m>0</m> up to <m>4</m>, many points on the line segment are traced, not just the origin.</p>
-      </feedback>
-    </choice>
-  </choices>
-  <solution>
-    <p>Since <m>x=t^2</m> and <m>y=t^2</m>, we have <m>y=x</m>. Because <m>-2\le t&lt;2</m>, the quantity <m>t^2</m> takes all values from <m>0</m> to <m>4</m>, so the curve is the line segment from <m>(0,0)</m> to <m>(4,4)</m>. At <m>t=-2</m>, the particle starts at <m>(4,4)</m>. As <m>t</m> increases to <m>0</m>, it moves to <m>(0,0)</m>. Then as <m>t</m> increases from <m>0</m> toward <m>2</m>, it retraces the same segment back toward <m>(4,4)</m>. Most points on the segment are reached twice.</p>
-  </solution>
-</exercise> -->
 
 <exercise label="parametric-multiple-choice-multiple-answers">
-  <title>Parametric Curve, Select all that apply</title>
+  <title>Exercise: Select all that apply</title>
   <statement>
     <p>
       A particle moves according to <m>x=t^2</m> and <m>y=t^2</m> for <m>-2\le t&lt;2</m>.
@@ -396,7 +316,7 @@
 
 
 <exercise xml:id="matching-parametric-distractors" label="matching-parametric-concepts-with-distractors">
-  <title>Match Parametric Equations to Graph Descriptions (with Distractors)</title>
+  <title>Exercise: Match Parametric Equations to Graph Descriptions (with Distractors)</title>
   <idx>parametric matching</idx>
   <statement>
     <p>
@@ -436,21 +356,98 @@
       <response>A vertical line segment</response>
     </match>
  <!-- Distractors -->
- 
     <match>     
       <response>Line segment along <m>y=2x</m> from <m>(0,0)</m> to <m>(2,4)</m></response>
     </match>
     <match>
-    <response>Circle of radius 2 centered at the origin</response>
+      <response>Circle of radius 2 centered at the origin</response>
     </match>
     <match>
-            <response>An horizontal line segment</response>
-
+      <response>An horizontal line segment</response>
     </match>
     <response>Downward-opening parabola from (-2,4) to (2,4)</response>
     <response>Horizontal line y=3</response>
     <response>Figure traced only once from t=0 to t=1</response>
   </cardsort>
+</exercise>
+
+<exercise xml:id="matching-parametric-reset" label="matching-parametric-concepts">
+  <title>Exercise: Match Parametric Equations to Graph Descriptions II (with Distractors)</title>
+  <idx>parametric matching with distractors</idx>
+
+  <statement>
+    <p>
+      Match each parametric curve with the description of its graph or motion.
+      Some responses may not match any curve.
+    </p>
+  </statement>
+
+  <feedback>
+    <p>
+      To analyze a parametric curve, try eliminating the parameter first.
+      Then consider the interval for <m>t</m> and whether the particle traces the curve once, retraces part of it, 
+      or changes direction.
+    </p>
+  </feedback>
+
+  <cardsort>
+    <!-- True matches -->
+    <match>
+      <premise order="1"><m>x=t^2,\ y=t^2,\ -2\le t&lt;2</m></premise>
+      <response>Line segment on <m>y=x</m> from <m>(0,0)</m> to <m>(4,4)</m>, mostly traced twice</response>
+    </match>
+
+    <match>
+      <premise order="2"><m>x=\cos t,\ y=\sin t</m>, <m>0\le t\le 2\pi</m></premise>
+      <response>Circle of radius 1 centered at the origin, traced once counterclockwise</response>
+    </match>
+
+    <match>
+      <premise order="3"><m>x=t,\ y=t^2,\ -2\le t\le 2</m></premise>
+      <response>Upward-opening parabola from <m>(-2,4)</m> through <m>(0,0)</m> to <m>(2,4)</m></response>
+    </match>
+
+    <match>
+      <premise order="4"><m>x=2\cos t,\ y=3\sin t</m>, <m>0\le t\le 2\pi</m></premise>
+      <response>Ellipse centered at the origin with horizontal semiaxis 2 and vertical semiaxis 3</response>
+    </match>
+
+    <match>
+      <premise order="5"><m>x=t^3,\ y=t^6,\ -1\le t\le 1</m></premise>
+      <response>Upper half of the curve <m>y=x^2</m> from <m>(-1,1)</m> to <m>(1,1)</m></response>
+    </match>
+
+    <!-- Distractors: responses with no matching premise -->
+     <match>
+      <response>Horizontal line segment from <m>(-2,3)</m> to <m>(2,3)</m></response>
+     </match>
+     
+    <match><response>Circle of radius 2 centered at <m>(1,1)</m></response></match>
+    <match><response>Downward-opening parabola from <m>(-2,4)</m> to <m>(2,4)</m></response></match>
+    <response>Line segment on <m>y=x</m> from <m>(0,0)</m> to <m>(4,4)</m>, traced exactly once</response>
+    <response>Ellipse centered at the origin with horizontal semiaxis 3 and vertical semiaxis 2</response>
+  </cardsort>
+
+  <hint>
+    <p>
+      Some responses are distractors and should remain unmatched.
+      If two equations seem similar, pay close attention to the interval of <m>t</m> and the direction of motion.
+    </p>
+  </hint>
+
+  <solution>
+    <p>
+      The correct matches are found by identifying the geometric curve first and then checking the interval of <m>t</m>.
+      For example, <m>x=t^2</m> and <m>y=t^2</m> imply <m>y=x</m>, but only for <m>0\le x\le 4</m>, and the motion retraces the segment because both positive and negative values of <m>t</m> produce the same point.
+      The remaining unmatched responses are distractors.
+    </p>
+  </solution>
+
+  <statement>
+    <p>
+      <button type="button" onclick="window.location.reload();">Reset Problem</button>
+    </p>
+  </statement>
 </exercise>
 </exercises>
 </section>

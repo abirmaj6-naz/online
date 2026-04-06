@@ -1,0 +1,681 @@
+<section xml:id="sec-1-3parametric-questions">
+  <title>10.3 Calculus and Parametric Equations</title>
+
+  <exercises xml:id="calculus_parametric">
+
+  <introduction>
+    <p>
+        We are still interested in lines tangent to points on a curve. They describe how the 
+        <m>y</m>-values are changing with respect to the <m>x</m>-values, 
+        they are useful in making approximations, and they indicate instantaneous direction of travel.
+    </p>
+  </introduction>
+
+
+  <exercise xml:id="sec10-3-concept-mc-02" label="sec10-3-concept-mc-02">
+      <title>Exercise: Interpreting a horizontal tangent.</title>
+    <statement>
+      <p>
+        Suppose a particle moves along a parametric curve and at <m>t=t_0</m> we have
+        <m>\dfrac{dy}{dt}=0</m> and <m>\dfrac{dx}{dt}\neq 0</m>.
+        What does this tell us?
+      </p>
+    </statement>
+
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement><p>The tangent line to the curve is horizontal at the corresponding point.</p></statement>
+        <feedback><p>Correct. When <m>\dfrac{dy}{dt}=0</m> and <m>\dfrac{dx}{dt}\neq 0</m>, 
+          the slope of the tangent line to the curve <m>y(x)</m> is <m>\dfrac{dy}{dx}=0</m>.</p></feedback>
+      </choice>
+      <choice correct="no">
+        <statement><p>The particle has stopped moving completely.</p></statement>
+        <feedback><p><m>\dfrac{dy}{dt}=0</m> only means the vertical component of motion is zero at that instant.</p></feedback>
+      </choice>
+      <choice correct="no">
+        <statement><p>The tangent line is vertical at the corresponding point.</p></statement>
+        <feedback><p>A vertical tangent is associated with <m>\dfrac{dx}{dt}=0</m> and <m>\dfrac{dy}{dt}\neq 0</m>.</p></feedback>
+      </choice>
+      <choice correct="no">
+        <statement><p>The curve must have a local maximum in <m>y</m>.</p></statement>
+        <feedback><p>A horizontal tangent does not automatically imply a local maximum.</p></feedback>
+      </choice>
+    </choices>
+  </exercise>
+
+    <exercise xml:id="sec10-3-concept-mc-03" label="sec10-3-concept-mc-03">
+      <title>Exercise: Interpreting concavity for a parametric curve.</title>
+    <statement>
+
+      <p>
+        At a point on a parametric curve, suppose <m>\dfrac{d^2y}{dx^2}&gt;0</m>.
+        Which statement best describes the graph near that point?
+      </p>
+    </statement>
+
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement><p>The curve is concave up near that point (where the derivative is defined).</p></statement>
+        <feedback><p>Correct. A positive second derivative indicates concave up behavior.</p></feedback>
+      </choice>
+      <choice correct="no">
+        <statement><p>The curve must cross the <m>x</m>-axis at that point.</p></statement>
+        <feedback><p>Concavity does not determine whether the curve crosses an axis.</p></feedback>
+      </choice>
+      <choice correct="no">
+        <statement><p>The tangent line must be horizontal at that point.</p></statement>
+        <feedback><p>Concavity and slope are different ideas.</p></feedback>
+      </choice>
+      <choice correct="no">
+        <statement><p>The particle must be speeding up at that point.</p></statement>
+        <feedback><p>Concavity of the graph is not the same as speed increasing.</p></feedback>
+      </choice>
+    </choices>
+  </exercise>
+
+    <!-- <exercise xml:id="sec10-3-concept-sata-01" label="sec10-3-concept-sata-01">
+      <title>Exercise: Understanding parameterizations.</title>
+    <statement>
+      <p>
+        Select all statements that are true about parametric equations.
+      </p>
+    </statement>
+
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement><p>Different parametric equations can represent the same geometric curve.</p></statement>
+        <feedback><p>Correct.</p></feedback>
+      </choice>
+      <choice correct="yes">
+        <statement><p>Two parameterizations of the same curve may trace the curve at different speeds.</p></statement>
+        <feedback><p>Correct.</p></feedback>
+      </choice>
+      <choice correct="yes">
+        <statement><p>Two parameterizations of the same curve may trace the curve in opposite directions.</p></statement>
+        <feedback><p>Correct.</p></feedback>
+      </choice>
+      <choice correct="no">
+        <statement><p>If two parameterizations are different formulas, they must represent different curves.</p></statement>
+        <feedback><p>Different formulas can still describe the same curve.</p></feedback>
+      </choice>
+      <choice correct="no">
+        <statement><p>The parameter <m>t</m> must always represent time.</p></statement>
+        <feedback><p>The parameter is often interpreted as time, but it does not have to be.</p></feedback>
+      </choice>
+    </choices>
+  </exercise> -->
+
+    <exercise xml:id="sec10-3-concept-sata-02" label="sec10-3-concept-sata-02">
+      <title>Exercise: Horizontal and vertical tangents.</title>
+    <statement>
+      <p>
+        Select all true statements about tangent lines to parametric curves.
+      </p>
+    </statement>
+
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement><p>If <m>\dfrac{dy}{dt}=0</m> and <m>\dfrac{dx}{dt}\neq 0</m>, then the tangent line is horizontal.</p></statement>
+        <feedback><p>Correct.</p></feedback>
+      </choice>
+      <choice correct="yes">
+        <statement><p>If <m>\dfrac{dx}{dt}=0</m> and <m>\dfrac{dy}{dt}\neq 0</m>, then the tangent line is vertical.</p></statement>
+        <feedback><p>Correct.</p></feedback>
+      </choice>
+      <choice correct="no">
+        <statement><p>If <m>\dfrac{dy}{dt}=0</m>, then the particle is not moving.</p></statement>
+        <feedback><p>The particle may still be moving horizontally.</p></feedback>
+      </choice>
+      <choice correct="no">
+        <statement><p>If <m>\dfrac{dx}{dt}=0</m>, then the tangent line must be horizontal.</p></statement>
+        <feedback><p>This is the condition associated with a vertical tangent, provided <m>\dfrac{dy}{dt}\neq 0</m>.</p></feedback>
+      </choice>
+      <choice correct="yes">
+        <statement><p>A particle can be moving even when the tangent line is horizontal.</p></statement>
+        <feedback><p>Correct. The horizontal component of velocity may be nonzero.</p></feedback>
+      </choice>
+    </choices>
+  </exercise>
+
+    <!-- <exercise xml:id="sec10-3-concept-sata-03" label="sec10-3-concept-sata-03">
+      <title>Exercise: Interpreting motion from a parameterization.</title>
+    <statement>
+      <p>
+        A particle moves according to <m>x=\cos t</m>, <m>y=\sin t</m> for <m>0\le t\le 2\pi</m>.
+        Select all true statements.
+      </p>
+    </statement>
+
+    <choices randomize="yes">
+      <choice correct="yes">
+        <statement><p>The particle traces the unit circle.</p></statement>
+        <feedback><p>Correct.</p></feedback>
+      </choice>
+      <choice correct="yes">
+        <statement><p>The particle begins at <m>(1,0)</m>.</p></statement>
+        <feedback><p>Correct.</p></feedback>
+      </choice>
+      <choice correct="yes">
+        <statement><p>The particle moves counterclockwise.</p></statement>
+        <feedback><p>Correct.</p></feedback>
+      </choice>
+      <choice correct="no">
+        <statement><p>The particle begins at <m>(0,1)</m>.</p></statement>
+        <feedback><p>At <m>t=0</m>, the point is <m>(1,0)</m>.</p></feedback>
+      </choice>
+      <choice correct="no">
+        <statement><p>The particle traces the circle clockwise.</p></statement>
+        <feedback><p>The motion is counterclockwise.</p></feedback>
+      </choice>
+    </choices>
+  </exercise> -->
+
+    <exercise xml:id="sec10-3-concept-sata-04" label="sec10-3-concept-sata-04">
+    <title>Exercise: Same curve, different parameterizations.</title>
+     <statement>
+    <p>
+      Two particles move according to the parametric equations
+      <m>x=t,\ y=t^2</m> and <m>\overline{x}=2t,\ \overline{y}=4t^2</m>.
+      Select all true statements.
+    </p>
+  </statement>
+
+  <choices randomize="yes">
+    <choice correct="yes">
+      <statement>
+        <p>
+          Both particles trace the same parabola, 
+          but they may move along it at different rates.
+        </p>
+      </statement>
+      <feedback>
+        <p>
+        Correct. Both parameterizations describe the curve <m>y=x^2</m>, 
+        but the parameter changes how the curve is traced.
+      </p>
+    </feedback>
+    </choice>
+    <choice correct="no">
+      <statement>
+        <p>
+          The particles trace different curves because the equations are not identical.
+        </p>
+      </statement>
+      <feedback><p>Different parameterizations can describe the same geometric curve.</p></feedback>
+    </choice>
+    <choice correct="no">
+      <statement><p>Since both parametrizations describe the same parabola, so
+        <m>\dfrac{dy}{dx}</m> is equal to <m>\dfrac{d\overline{y}}{d\overline{x}}</m>.</p></statement>
+      <feedback><p>Both particles move along the parabola <m>y=x^2</m>, but at different speed.</p></feedback>
+    </choice>
+    <!-- <choice correct="yes">
+      <statement><p><m> \dfrac{d\overline{y}}{d\overline{x}}</m> is twice <m>\dfrac{dy}{dx}</m>.
+      </p></statement>
+      <feedback><p>There is no reason they must move in opposite directions.</p></feedback>
+    </choice>
+    <choice correct="yes">
+      <statement><p><m>\dfrac{dy}{dx} = 2\dfrac{d\overline{y}}{d\overline{x}}</m></p></statement>
+      <feedback><p>Correct. <m>\dfrac{dy}{dx} = 2t</m> and \dfrac{d\overline{y}}{d\overline{x}} = 4t.</p></feedback>
+    </choice> -->
+ <choice correct="yes">
+      <statement><p><m>\dfrac{dy}{dx}</m> is half of <m>\dfrac{d\overline{y}}{d\overline{x}}</m>.</p></statement>
+      <feedback><p>Correct. The second particle moves at twice the speed of the first particle.</p></feedback>
+    </choice>
+    <choice correct="yes">
+      <statement><p>The second particle is faster than the first, so 
+        <m>\dfrac{dy}{dx} \lt \dfrac{d\overline{y}}{d\overline{x}}</m></p></statement>
+      <feedback><p>Correct. The second particle moves at twice the speed of the first particle.</p></feedback>
+    </choice>
+ <choice correct="yes">
+      <statement><p>Both particles have constant acceleration.</p></statement>
+      <feedback><p>Correct. For the first particle the acceleration is 2 and for the second is 4 at any time <m>t</m></p></feedback>
+    </choice>
+    
+  </choices>
+</exercise>
+
+
+  <exercise xml:id="sec10-3-concept-match-01" label="sec10-3-concept-match-01">
+      <title>Exercise: Match each condition with its geometric interpretation.</title>
+    <statement>
+      <p>
+        Match each condition for a parametric curve with the correct interpretation.
+      </p>
+    </statement>
+
+    <cardsort>
+      <match>
+        <premise order="1"><m>\dfrac{dy}{dt}=0,\ \dfrac{dx}{dt}\neq 0</m></premise>
+        <response>Horizontal tangent line</response>
+      </match>
+      <match>
+        <premise order="2"><m>\dfrac{dx}{dt}=0,\ \dfrac{dy}{dt}\neq 0</m></premise>
+        <response>Horizontal normal line</response>
+      </match>
+      <match>
+        <premise order="3"><m>\dfrac{d^2y}{dx^2}&gt;0</m></premise>
+        <response>Concave up</response>
+      </match>
+      <match>
+        <premise order="4"><m>\dfrac{dx}{dt}>0</m>, <m>\dfrac{dy}{dt}>0</m></premise>
+        <response>The curve <m>y=y(x)</m> is increasing near <m>x</m>.</response>
+      </match>
+      <match>
+        <response>Constant speed</response>
+      </match>
+      <match>
+        <response>Clockwise motion</response>
+      </match>
+     <match>
+        <response>The curve <m>y=y(x)</m> is decreasing near <m>x</m>.</response>
+      </match> 
+    </cardsort>
+  </exercise>
+
+  <!-- <exercise xml:id="sec10-3-concept-match-02" label="sec10-3-concept-match-02">
+      <title>Exercise: Match each parameterization with the motion it describes.</title>
+    <statement>
+      <p>
+        Match each parameterization with the corresponding description of the motion.
+      </p>
+    </statement>
+
+    <cardsort>
+      <match>
+        <premise order="1"><m>x=\cos t,\ y=\sin t,</m> <m> 0\le t\le 2\pi</m></premise>
+        <response>One counterclockwise trip around the unit circle</response>
+      </match>
+      <match>
+        <premise order="2"><m>x=\cos t,\ y=-\sin t,</m> <m> 0 \le t\le 2\pi</m></premise>
+        <response>One clockwise trip around the unit circle</response>
+      </match>
+      <match>
+        <premise order="3"><m>x=t,\ y=t^2,\ -1\le t\le 1</m></premise>
+        <response>Part of the parabola <m>y=x^2</m> traced from left to right</response>
+      </match>
+      <match>
+        <response>Upper semicircle only</response>
+      </match>
+      <match>
+        <response>Straight line traced twice</response>
+      </match>
+    </cardsort>
+  </exercise>
+
+  <exercise xml:id="sec10-3-concept-match-03" label="sec10-3-concept-match-03">
+      <title>Exercise: Match each statement with the best description.</title>
+    <statement>
+      <p>
+        Match each statement about a parametric curve with the correct conceptual idea.
+      </p>
+    </statement>
+    <cardsort>
+      <match>
+        <premise order="1">Different formulas produce the same geometric curve.</premise>
+        <response>Same curve, different parameterization</response>
+      </match>
+      <match>
+        <premise order="2">The curve is traced in the reverse order as <m>t</m> increases.</premise>
+        <response>Opposite direction of motion</response>
+      </match>
+      <match>
+        <premise order="3">The particle reaches some parts of the curve more quickly than others.</premise>
+        <response>Nonconstant speed along the curve</response>
+      </match>
+      <match>
+        <response>Vertical tangent at every point</response>
+      </match>
+      <match>
+        <response>The curve must be a circle</response>
+      </match>
+    </cardsort>
+  </exercise> -->
+
+  <!-- <exercise xml:id="ex-10-3-conceptual-tangent-normal" label="mathematical-multiple-choice">
+  <title>Exercise: Multiple Choice</title>
+  <statement>
+    <p>
+      Consider a curve defined parametrically by <m>x=f(t)</m> and <m>y=g(t)</m>.
+      Suppose that at <m>t=t_0</m>, we have <m>\dfrac{dy}{dx}=0</m> and both
+      <m>\dfrac{dx}{dt}</m> and <m>\dfrac{dy}{dt}</m> are defined.
+      Which statement must be true?
+    </p>
+  </statement>
+  <choices>
+    <choice correct="yes">
+      <statement>
+        <p>
+          The tangent line is horizontal at the point corresponding to <m>t_0</m>.
+        </p>
+      </statement>
+      <feedback>
+        <p>
+          Correct. A slope of <m>\dfrac{dy}{dx}=0</m> means the tangent line is horizontal,
+          provided the derivative exists in the usual sense.
+        </p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement>
+        <p>
+          The tangent line is vertical at the point corresponding to <m>t_0</m>.
+        </p>
+      </statement>
+      <feedback>
+        <p>
+          Incorrect. A vertical tangent is associated with an undefined or infinite value of
+          <m>\dfrac{dy}{dx}</m>, not with <m>\dfrac{dy}{dx}=0</m>.
+        </p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement>
+        <p>
+          The normal line is horizontal at the point corresponding to <m>t_0</m>.
+        </p>
+      </statement>
+      <feedback>
+        <p>
+          Incorrect. If the tangent line is horizontal, then the normal line is vertical.
+        </p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement>
+        <p>
+          The curve must have a local maximum or minimum of <m>y</m> at <m>t=t_0</m>.
+        </p>
+      </statement>
+      <feedback>
+        <p>
+          Incorrect. A horizontal tangent does not automatically imply a local maximum or minimum.
+          More information about how the curve behaves near <m>t_0</m> is needed.
+        </p>
+      </feedback>
+    </choice>
+  </choices>
+  <hint>
+    <p>
+      Remember: the slope of the tangent line is <m>\dfrac{dy}{dx}</m>, and the normal line is
+      perpendicular to the tangent line.
+    </p>
+  </hint>
+</exercise> -->
+
+<exercise xml:id="ex-10-3-conceptual-concavity-arclength" label="mathematical-multiple-choice-multiple-answers">
+  <title>Exercise: Select all that apply</title>
+  <statement>
+    <p>
+      Let a smooth curve be given by parametric equations <m>x=f(t)</m> and <m>y=g(t)</m> on
+      <m>a\le t\le b</m>. Which of the following statements are true?
+      Select all that apply.
+    </p>
+  </statement>
+  <choices>
+    <choice correct="yes">
+      <statement>
+        <p>
+          The arc length of the curve from <m>t=a</m> to <m>t=b</m> is
+          <m>\displaystyle L=\int_a^b \sqrt{\left(\frac{dx}{dt}\right)^2+\left(\frac{dy}{dt}\right)^2}\,dt</m>.
+        </p>
+      </statement>
+      <feedback>
+        <p>
+          Correct. This is the standard arc length formula for a parametrically defined curve.
+        </p>
+      </feedback>
+    </choice>
+    <choice correct="yes">
+      <statement>
+        <p>
+          To determine concavity of a parametric curve, one typically studies
+          <m>\dfrac{d^2y}{dx^2}</m>, not just <m>\dfrac{d^2y}{dt^2}</m>.
+        </p>
+      </statement>
+      <feedback>
+        <p>
+          Correct. Concavity with respect to the graph in the <m>xy</m>-plane is determined by
+          <m>\dfrac{d^2y}{dx^2}</m>, since this describes how the slope <m>\dfrac{dy}{dx}</m>
+          changes as <m>x</m> changes.
+        </p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement>
+        <p>
+          If <m>\dfrac{d^2y}{dt^2}>0</m> on an interval, then the parametric curve must be concave up there.
+        </p>
+      </statement>
+      <feedback>
+        <p>
+          Incorrect. Concavity of a parametric curve depends on <m>\dfrac{d^2y}{dx^2}</m>, not merely
+          on <m>\dfrac{d^2y}{dt^2}</m>.
+        </p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement>
+        <p>
+          The arc length can always be found by integrating
+          <m>\displaystyle \int_a^b \left(\frac{dy}{dx}\right)\,dt</m>.
+        </p>
+      </statement>
+      <feedback>
+        <p>
+          Incorrect. Arc length depends on the total rate of change in both coordinates, so both
+          <m>\dfrac{dx}{dt}</m> and <m>\dfrac{dy}{dt}</m> are needed.
+        </p>
+      </feedback>
+    </choice>
+    <choice>
+      <statement>
+        <p>
+          If <m>\dfrac{dy}{dx}</m> is increasing as <m>x</m> increases, then the curve is concave down.
+        </p>
+      </statement>
+      <feedback>
+        <p>
+          Incorrect. If <m>\dfrac{dy}{dx}</m> is increasing as <m>x</m> increases, then the curve is
+          concave up.
+        </p>
+      </feedback>
+    </choice>
+  </choices>
+  <hint>
+    <p>
+      Separate the ideas:
+      <m>\dfrac{dy}{dx}</m> gives slope,
+      <m>\dfrac{d^2y}{dx^2}</m> gives concavity,
+      and arc length measures the total distance traveled along the curve.
+    </p>
+  </hint>
+</exercise>
+
+<!-- <exercise xml:id="parsons-10-3-arclength-formula-distractors" label="horizontal-parson-math-10-3-2b" language="math">
+  <title></title>
+  <statement>
+    <p>
+      Rearrange the needed blocks to form the correct arc length formula for a parametric curve
+      from <m>t=a</m> to <m>t=b</m>. Not all blocks will be used.
+    </p>
+  </statement>
+  <blocks layout="horizontal" randomize="yes">
+    <block order="1" correct="yes"><m>L</m></block>
+    <block order="2" correct="yes"><m>=</m></block>
+    <block order="3" correct="yes"><m>\displaystyle \int_a^b</m></block>
+    <block order="4" correct="yes"><m>\sqrt{\left(\dfrac{dx}{dt}\right)^2+\left(\dfrac{dy}{dt}\right)^2}</m></block>
+    <block order="5" correct="yes"><m>\,dt</m></block>
+
+    <block correct="no"><m>\dfrac{dy}{dx}</m></block>
+    <block correct="no"><m>\left(\dfrac{dx}{dt}\right)+\left(\dfrac{dy}{dt}\right)</m></block>
+    <block correct="no"><m>\,dx</m></block>
+  </blocks>
+</exercise> -->
+ <!-- ========================================================= -->
+  <!-- 4. Formula for d^2y/dx^2 -->
+  <!-- ========================================================= -->
+
+  <!-- <exercise label="parsons-10-3-second-derivative" language="math">
+    <title/>
+    <statement>
+      <p>
+        Arrange the blocks to form the standard formula for the second
+        derivative <m>\dfrac{d^2y}{dx^2}</m> of a parametric curve.
+      </p>
+    </statement>
+
+    <blocks layout="horizontal" randomize="yes">
+      <block order="1"><m>\dfrac{d^2y}{dx^2}</m></block>
+      <block order="2"><m>=</m></block>
+      <block order="3"><m>\dfrac{d}{dt}\!\left(\dfrac{dy}{dx}\right)</m></block>
+      <block order="4"><m>\cdot</m></block>
+      <block order="5"><m>\dfrac{1}{dx/dt}</m></block>
+    </blocks>
+
+    <hint>
+      <p>
+        Differentiate <m>\dfrac{dy}{dx}</m> with respect to <m>t</m>, then
+        convert from <m>t</m>-differentiation to <m>x</m>-differentiation.
+      </p>
+    </hint>
+
+    <answer>
+      <p>
+        <m>\dfrac{d^2y}{dx^2}
+        =
+        \dfrac{d}{dt}\!\left(\dfrac{dy}{dx}\right)\cdot\dfrac{1}{dx/dt}</m>
+      </p>
+    </answer>
+
+    <solution>
+      <p>
+        Since <m>\dfrac{d}{dx}=\dfrac{1}{dx/dt}\dfrac{d}{dt}</m>, we apply this
+        operator to <m>\dfrac{dy}{dx}</m>. Thus
+        <m>\dfrac{d^2y}{dx^2}
+        =
+        \dfrac{d}{dt}\!\left(\dfrac{dy}{dx}\right)\cdot\dfrac{1}{dx/dt}</m>.
+      </p>
+    </solution>
+  </exercise> -->
+
+<!-- <exercise label="parsons-10-3-arc-length-specific-1" language="math">
+  <title> Build the Arc Length Integral </title>
+  <statement>
+    <p>
+      The curve is given parametrically by <m>x=t</m> and <m>y=t^2</m> for
+      <m>0\le t\le 1</m>.
+      Arrange the blocks to form the integral that gives the arc length of the curve.
+      Not all blocks will be used.
+    </p>
+  </statement>
+
+  <blocks layout="horizontal" randomize="yes">
+    <block order="1"><m>L</m></block>
+    <block order="2"><m>=</m></block>
+    <block order="3"><m>\displaystyle\int_0^1</m></block>
+    <block order="4"><m>\sqrt{1+4t^2}</m></block>
+    <block order="5"><m>\,dt</m></block>
+    <block correct="no"><m>\sqrt{t^2+4t^4}</m></block>
+    <block correct="no"><m>\sqrt{1+2t}</m></block>
+
+  </blocks>
+
+  <hint>
+    <p>
+      First compute <m>\dfrac{dx}{dt}</m> and <m>\dfrac{dy}{dt}</m>, then use
+      <m>L=\int_a^b\sqrt{\left(\dfrac{dx}{dt}\right)^2+\left(\dfrac{dy}{dt}\right)^2}\,dt</m>.
+    </p>
+  </hint>
+
+  <answer>
+    <p>
+      <m>L=\displaystyle\int_0^1\sqrt{1+4t^2}\,dt</m>
+    </p>
+  </answer>
+
+  <solution>
+    <p>
+      Since <m>x=t</m>, we have <m>\dfrac{dx}{dt}=1</m>. Since <m>y=t^2</m>,
+      we have <m>\dfrac{dy}{dt}=2t</m>. Therefore,
+      <m>
+        L=\int_0^1 \sqrt{\left(\dfrac{dx}{dt}\right)^2+\left(\dfrac{dy}{dt}\right)^2}\,dt
+        =\int_0^1 \sqrt{1^2+(2t)^2}\,dt
+        =\int_0^1 \sqrt{1+4t^2}\,dt.
+      </m>
+    </p>
+  </solution>
+</exercise> -->
+
+<exercise label="horizontal-parson-arc-length-specific-hard" language="math">
+  <title>Build the Arc Length Integral</title>
+  <statement>
+    <p>
+      Consider the parametric curve
+      <m>x(t)=t^3-3t,\quad y(t)=t^2+1,\quad -1\le t\le 2.</m>
+    </p>
+    <p>
+      Arrange the blocks to form the correct expression for the arc length of the curve on the given interval.
+    </p>
+    <p>
+      <em>Note:</em> Some blocks are distractors and should not be used.
+    </p>
+  </statement>
+
+  <blocks layout="horizontal" randomize="yes">
+    <!-- Correct blocks -->
+    <block order="1"><m>\int_{-1}^{2}</m></block>
+    <block order="2">sqrt</block>
+    <block order="3"><m>\Bigl(</m></block>
+    <block order="3"><m>\left(3t^2-3\right)^2</m></block>
+    <block order="4"><m>+</m></block>
+    <block order="5"><m>4t^2</m></block>
+    <block order="6"><m>\Bigr)</m></block>
+    <block order="7"><m>\,dt</m></block>
+
+    <!-- Distractors -->
+    <block correct="no"><m>\int_{0}^{2}</m></block>
+    <!-- <block correct="no"><m>\int_{-1}^{2}\left[\cdots\right]\,dt</m></block> -->
+    <block correct="no"><m>\left(3t^2-3\right)</m></block>
+    <block correct="no"><m>2t</m></block>
+    <!--
+    <block><m>\left(6t\right)^2</m></block>
+    <block><m>\sqrt{\left(3t^2-3\right)^2-\left(2t\right)^2}</m></block>
+    <block><m>\sqrt{\left(3t^2-3\right)+\left(2t\right)}</m></block>
+    <block><m>\,dx</m></block>
+    <block><m>\,ds</m></block>
+    <block><m>\left(3t^2+3\right)^2</m></block> -->
+  </blocks>
+
+  <answer>
+    <p>
+      The correct arc length expression is
+      <me>
+        \int_{-1}^{2}\sqrt{\left(3t^2-3\right)^2+\left(2t\right)^2}\,dt.
+      </me>
+    </p>
+  </answer>
+
+  <solution>
+    <p>
+      For a parametric curve <m>x=x(t)</m>, <m>y=y(t)</m>, the arc length on <m>a\le t\le b</m> is
+      <me>
+        L=\int_a^b \sqrt{\left(\frac{dx}{dt}\right)^2+\left(\frac{dy}{dt}\right)^2}\,dt.
+      </me>
+    </p>
+    <p>
+      Here,
+      <me>
+        \frac{dx}{dt}=3t^2-3,\qquad \frac{dy}{dt}=2t.
+      </me>
+    </p>
+    <p>
+      Therefore,
+      <me>
+        L=\int_{-1}^{2}\sqrt{\left(3t^2-3\right)^2+\left(2t\right)^2}\,dt.
+      </me>
+    </p>
+  </solution>
+</exercise>
+
+</exercises>
+</section>
