@@ -1,0 +1,3 @@
+# Keep build and diagnostic logs out of Git.
+/logs/
+*.log
