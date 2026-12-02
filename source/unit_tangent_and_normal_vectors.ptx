@@ -1,0 +1,44 @@
+<section xml:id="sec-12-4-unit-tangent-normal-questions">
+  <title>12.4 Unit Tangent and Normal Vectors</title>
+  <exercises xml:id="unit-tangent-normal-questions">
+    <introduction><p>The following conceptual exercises explore how unit tangent vectors separate direction from speed, how unit normal vectors describe turning, and why the derivative of the unit tangent vector must be normalized.</p></introduction>
+    <exercise xml:id="sec12-4-direction-speed-mc-01" label="sec12-4-direction-speed-mc-01">
+      <title>Exercise: Same Direction, Different Speeds</title>
+      <statement><p>Two particles pass through the same point on a smooth curve. At that point their velocities are <m>\vec v_A=\langle3,4\rangle</m> and <m>\vec v_B=\langle6,8\rangle</m>, measured in meters per second. Which statement correctly compares their unit tangent vectors and speeds?</p></statement>
+      <choices randomize="yes">
+        <choice correct="yes"><statement><p>The unit tangent vectors are equal, but particle B has twice particle A's speed.</p></statement><feedback><p>Correct. The velocities have the same direction, and <m>\vec v_B=2\vec v_A</m>. Dividing each velocity by its magnitude gives <m>\vec T_A=\vec T_B=\langle3/5,4/5\rangle</m>. Their speeds are <m>5</m> and <m>10</m> meters per second.</p></feedback></choice>
+        <choice correct="no"><statement><p>Particle B's unit tangent vector is twice particle A's unit tangent vector.</p></statement><feedback><p>The velocity doubles, but its magnitude doubles too. Normalizing cancels this factor. Both unit tangent vectors have magnitude one.</p></feedback></choice>
+        <choice correct="no"><statement><p>The particles have equal speeds because they move in the same direction.</p></statement><feedback><p>Direction alone does not determine speed. Speed is the magnitude of velocity, which is twice as large for B.</p></feedback></choice>
+        <choice correct="no"><statement><p>Their unit tangent vectors point in opposite directions because the particles have different speeds.</p></statement><feedback><p>A positive scalar multiple preserves direction. A negative scalar multiple would reverse direction; changing speed alone does not do so.</p></feedback></choice>
+      </choices>
+      <hint><p>Use <m>\vec T=\vec v/\|\vec v\|</m>. What happens to this quotient when velocity is multiplied by a positive constant?</p></hint>
+    </exercise>
+    <exercise xml:id="sec12-4-normal-meaning-sata-01" label="sec12-4-normal-meaning-sata-01">
+      <title>Exercise: What Does the Unit Normal Tell Us?</title>
+      <statement><p>Let <m>\vec r(t)</m> be a twice continuously differentiable position function on an open interval, with <m>\vec r\,'(t)\ne\vec0</m> and <m>\vec T\,'(t)\ne\vec0</m> throughout that interval. Let <m>\vec N(t)</m> denote its principal unit normal vector. Select all statements that must be true.</p></statement>
+      <choices randomize="yes">
+        <choice correct="yes"><statement><p><m>\vec T(t)\cdot\vec N(t)=0</m>.</p></statement><feedback><p>Correct. Since <m>\vec T\cdot\vec T=1</m>, differentiation gives <m>2\vec T\cdot\vec T\,'=0</m>. The vector <m>\vec N</m> is a positive scalar multiple of <m>\vec T\,'</m>, so it is perpendicular to <m>\vec T</m>.</p></feedback></choice>
+        <choice correct="yes"><statement><p><m>\vec N(t)</m> points in the direction in which the unit tangent vector is changing.</p></statement><feedback><p>Correct. The principal unit normal is <m>\vec N=\vec T\,'/\|\vec T\,'\|</m>. It describes the turning of the tangent direction.</p></feedback></choice>
+        <choice correct="yes"><statement><p>If speed is constant throughout the interval, acceleration points in the direction of <m>\vec N(t)</m>.</p></statement><feedback><p>Correct. Write <m>\vec v=c\vec T</m> for the constant speed <m>c\gt0</m>. Then <m>\vec a=c\vec T\,'=c\|\vec T\,'\|\vec N</m>. The coefficient is positive under the stated assumptions.</p></feedback></choice>
+        <choice correct="no"><statement><p>Acceleration always points in the direction of <m>\vec N(t)</m>, even when speed is changing.</p></statement><feedback><p>When speed is changing, acceleration also has a tangential component. If <m>v=\|\vec r\,'\|</m>, then <m>\vec a=v'\vec T+v\vec T\,'</m>. Normalizing acceleration therefore does not generally produce the principal unit normal.</p></feedback></choice>
+        <choice correct="no"><statement><p>Any unit vector perpendicular to <m>\vec T(t)</m> must equal <m>\vec N(t)</m>.</p></statement><feedback><p>Perpendicularity and unit length alone do not specify the direction of turning. For example, <m>-\vec N</m> also has length one and is perpendicular to <m>\vec T</m>, but points in the opposite direction.</p></feedback></choice>
+      </choices>
+      <hint><p>Distinguish a change in speed from a change in direction. The derivative of a constant-length vector is perpendicular to that vector.</p></hint>
+    </exercise>
+    <exercise xml:id="sec12-4-build-normal-hparsons-01" label="sec12-4-build-normal-hparsons-01" language="math">
+      <title>Exercise: Build the Principal Unit Normal</title>
+      <statement><p>For a smooth motion with nonzero velocity, <m>\vec T(t)</m> gives the direction of travel. Assume <m>\vec T\,'(t)\ne\vec0</m>. Arrange the tiles from left to right to form a formula for the principal unit normal vector.</p><p>Begin with <m>\vec N(t)</m> and an equals sign. Then write a single quotient: the vector describing the change in tangent direction, followed by the division symbol, followed by that vector's magnitude. Leave out the two incorrect tiles.</p></statement>
+      <blocks layout="horizontal" randomize="yes">
+        <block order="4"><m>\vec N(t)</m></block>
+        <block order="2"><m>=</m></block>
+        <block order="6"><m>\vec T\,'(t)</m></block>
+        <block order="1"><m>\big/</m></block>
+        <block order="7"><m>\|\vec T\,'(t)\|</m></block>
+        <block order="3" correct="no"><m>\vec r\,'(t)</m></block>
+        <block order="5" correct="no"><m>\|\vec T(t)\|</m></block>
+      </blocks>
+      <hint><p>Differentiate the unit tangent vector to find the direction of turning. Then divide by the magnitude of that derivative to obtain length one.</p></hint>
+      <solution><md number="no">\vec N(t)=\vec T\,'(t)\big/\|\vec T\,'(t)\|.</md><p>The vector <m>\vec T\,'</m> describes the change in tangent direction, but it need not have length one. Dividing by its own magnitude preserves its direction and makes its length one. Dividing by <m>\|\vec T\|=1</m> would leave its length unchanged. Using <m>\vec r\,'</m> in the numerator would use the direction of motion rather than the direction in which the tangent is turning.</p><p>The assumption <m>\vec T\,'\ne\vec0</m> is essential because the denominator must be nonzero.</p></solution>
+    </exercise>
+  </exercises>
+</section>

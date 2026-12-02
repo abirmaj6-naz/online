@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+
+<chapter xml:id="ch-chapter-12" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>
+    Chapter 12 Vector Valued Functions
+</title>
+
+  <introduction>
+    <p> Text before the first section. </p>
+  </introduction>
+
+  <!-- include sections -->
+  <!-- <xi:include href="sec-section-name.ptx" /> -->
+  <xi:include href="vector_valued_functions.ptx" />
+  <xi:include href="calculus_and_vector_valued_functions.ptx" />
+  <xi:include href="the_calculus_of_motion.ptx" />
+  <xi:include href="unit_tangent_and_normal_vectors.ptx" />
+</chapter>
+
