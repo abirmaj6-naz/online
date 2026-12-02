@@ -69,7 +69,7 @@
         <p>Two particles have position functions</p>
         <me>\vec r_A(t)=\langle\cos t,\sin t\rangle,\qquad \vec r_B(t)=\langle\cos(2t),\sin(2t)\rangle,</me>
         <p>for <m>0\le t\le2\pi</m>, with position measured in meters and time in seconds. A student claims, <q>Both particles trace the same circle, so they have the same velocity, acceleration, and total distance traveled.</q></p>
-        <p>Match each quantity with the correct comparison of particles A and B. Use the full interval <m>0\le t\le2\pi</m> unless a time is specified. Each response is used once.</p>
+        <p>Match each quantity with the correct comparison of particles A and B. Use the full interval <m>0\le t\le2\pi</m> unless a time is specified. Use each selected response once. Three response blocks in the right column are distractors and will not be used.</p>
       </statement>
       <feedback><p>The geometric path alone does not specify the timing or number of traversals. Compare angular rates, differentiate for velocity and acceleration, and use the endpoints for displacement.</p></feedback>
       <cardsort>
@@ -97,6 +97,9 @@
           <premise order="6">Displacements over the full interval</premise>
           <response>Both: <m>\langle0,0\rangle</m> meters</response>
         </match>
+        <match><response>A: <m>2</m> m/s; B: <m>1</m> m/s</response></match>
+        <match><response>Both: <m>2\pi</m> meters</response></match>
+        <match><response>A: <m>\langle-1,0\rangle</m> meters per second squared; B: <m>\langle-2,0\rangle</m> meters per second squared</response></match>
       </cardsort>
       <hint><p>Compare how quickly the angles <m>t</m> and <m>2t</m> change. Differentiate each position function to find velocity and acceleration. Displacement depends on endpoints, while distance counts all travel, including repeated trips around the circle.</p></hint>
       <solution>
