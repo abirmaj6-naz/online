@@ -114,13 +114,13 @@
     <exercise xml:id="sec12-3-recover-position-hparsons-01" label="sec12-3-recover-position-hparsons-01" language="math">
       <title>Exercise: What Else Do We Need Besides Acceleration?</title>
       <statement>
-        <p>A particle has continuous acceleration <m>\vec a(t)</m>, initial velocity <m>\vec v(0)=\vec v_0</m>, and initial position <m>\vec r(0)=\vec r_0</m>. Arrange the tiles from left to right to form its position formula for <m>t\ge0</m>. Leave out the two incorrect tiles.</p>
-        <p>Begin with the position at time <m>t</m>, followed by the initial position, the displacement due to the initial velocity, and then the displacement due to acceleration. The variables <m>s</m> and <m>u</m> are integration variables.</p>
+        <p>A particle has continuous acceleration <m>\vec a(t)</m>, initial velocity <m>\vec v(0)=\vec v_0</m>, and initial position <m>\vec r(0)=\vec r_0</m>. Arrange the tiles from left to right to express its displacement as the sum of the contribution from initial velocity and the contribution from acceleration, for <m>t\ge0</m>. Leave out the two incorrect tiles.</p>
+        <p>Begin with the displacement <m>\vec r(t)-\vec r_0</m>, followed by an equals sign. The variables <m>s</m> and <m>u</m> are integration variables.</p>
       </statement>
       <blocks layout="horizontal" randomize="yes">
-        <block order="4"><m>\vec r(t)=</m></block>
-        <block order="7"><m>\vec r_0</m></block>
-        <block order="2"><m>+\,t\vec v_0</m></block>
+        <block order="4"><m>\vec r(t)-\vec r_0</m></block>
+        <block order="7"><m>=</m></block>
+        <block order="2"><m>t\vec v_0</m></block>
         <block order="6"><m>+\displaystyle\int_0^t</m></block>
         <block order="1"><m>\displaystyle\left(\int_0^s\vec a(u)\,du\right)</m></block>
         <block order="5"><m>ds</m></block>
@@ -129,9 +129,9 @@
       </blocks>
       <hint><p>Integrating acceleration gives the change in velocity. Integrating velocity gives the change in position. Include the initial conditions at the appropriate stages.</p></hint>
       <solution>
-        <p>First, <m>\vec v(s)=\vec v_0+\int_0^s\vec a(u)\,du</m>. Integrating velocity from <m>0</m> to <m>t</m> and adding the initial position gives</p>
-        <md number="no">\vec r(t)=\vec r_0+t\vec v_0+\int_0^t\left(\int_0^s\vec a(u)\,du\right)ds.</md>
-        <p>The initial position locates the starting point. The term <m>t\vec v_0</m> accounts for motion at the initial velocity, and the nested integral adds the displacement caused by acceleration. A single integral of acceleration gives the change in velocity, so a second integration is needed to obtain displacement. When acceleration varies, its effect must be accumulated by integration; multiplying its value at time <m>t</m> by <m>t</m> generally does not give the change in velocity.</p>
+        <p>First, <m>\vec v(s)=\vec v_0+\int_0^s\vec a(u)\,du</m>. Integrating velocity from <m>0</m> to <m>t</m> gives the displacement formula</p>
+        <md number="no">\vec r(t)-\vec r_0=t\vec v_0+\int_0^t\left(\int_0^s\vec a(u)\,du\right)ds.</md>
+        <p>The difference <m>\vec r(t)-\vec r_0</m> is the displacement from the starting point. The term <m>t\vec v_0</m> accounts for motion at the initial velocity, and the nested integral adds the displacement caused by acceleration. A single integral of acceleration gives the change in velocity, so a second integration is needed to obtain displacement. When acceleration varies, its effect must be accumulated by integration; multiplying its value at time <m>t</m> by <m>t</m> generally does not give the change in velocity.</p>
       </solution>
     </exercise>
   </exercises>
