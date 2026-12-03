@@ -375,17 +375,17 @@ eBookConfig.enable_chatcodes =  false;
 </h3>
 <div class="ptx-runestone-container"><div class="runestone hparsons_section"><div data-component="hparsons" class="hparsons_section" id="rs-sec12-3-recover-position-hparsons-01">
 <div class="hp_question">
-<div class="para" id="sec12-3-recover-position-hparsons-01-2-1">A particle has continuous acceleration <span class="process-math">\(\vec a(t)\text{,}\)</span> initial velocity <span class="process-math">\(\vec v(0)=\vec v_0\text{,}\)</span> and initial position <span class="process-math">\(\vec r(0)=\vec r_0\text{.}\)</span> Arrange the tiles from left to right to form its position formula for <span class="process-math">\(t\ge0\text{.}\)</span> Leave out the two incorrect tiles.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec12-3-recover-position-hparsons-01-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="sec12-3-recover-position-hparsons-01-2-1">A particle has continuous acceleration <span class="process-math">\(\vec a(t)\text{,}\)</span> initial velocity <span class="process-math">\(\vec v(0)=\vec v_0\text{,}\)</span> and initial position <span class="process-math">\(\vec r(0)=\vec r_0\text{.}\)</span> Arrange the tiles from left to right to express its displacement as the sum of the contribution from initial velocity and the contribution from acceleration, for <span class="process-math">\(t\ge0\text{.}\)</span> Leave out the two incorrect tiles.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec12-3-recover-position-hparsons-01-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div> 
-<div class="para" id="sec12-3-recover-position-hparsons-01-2-2">Begin with the position at time <span class="process-math">\(t\text{,}\)</span> followed by the initial position, the displacement due to the initial velocity, and then the displacement due to acceleration. The variables <span class="process-math">\(s\)</span> and <span class="process-math">\(u\)</span> are integration variables.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec12-3-recover-position-hparsons-01-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="sec12-3-recover-position-hparsons-01-2-2">Begin with the displacement <span class="process-math">\(\vec r(t)-\vec r_0\text{,}\)</span> followed by an equals sign. The variables <span class="process-math">\(s\)</span> and <span class="process-math">\(u\)</span> are integration variables.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec12-3-recover-position-hparsons-01-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </div>
 <div class="hparsons"></div>
 <textarea style="visibility: hidden" data-randomize="true" data-reuse="false" data-blockanswer="0 1 2 3 4 5">
 --blocks--
-<span class="process-math">\(\vec r(t)=\)</span>
-<span class="process-math">\(\vec r_0\)</span>
-<span class="process-math">\(+\,t\vec v_0\)</span>
+<span class="process-math">\(\vec r(t)-\vec r_0\)</span>
+<span class="process-math">\(=\)</span>
+<span class="process-math">\(t\vec v_0\)</span>
 <span class="process-math">\(+\displaystyle\int_0^t\)</span>
 <span class="process-math">\(\displaystyle\left(\int_0^s\vec a(u)\,du\right)\)</span>
 <span class="process-math">\(ds\)</span>
@@ -402,14 +402,14 @@ eBookConfig.enable_chatcodes =  false;
 </div></details>
 <details id="sec12-3-recover-position-hparsons-01-5" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
 <div class="solution solution-like knowl__content">
-<div class="para" id="sec12-3-recover-position-hparsons-01-5-1">First, <span class="process-math">\(\vec v(s)=\vec v_0+\int_0^s\vec a(u)\,du\text{.}\)</span> Integrating velocity from <span class="process-math">\(0\)</span> to <span class="process-math">\(t\)</span> and adding the initial position gives<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec12-3-recover-position-hparsons-01-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="sec12-3-recover-position-hparsons-01-5-1">First, <span class="process-math">\(\vec v(s)=\vec v_0+\int_0^s\vec a(u)\,du\text{.}\)</span> Integrating velocity from <span class="process-math">\(0\)</span> to <span class="process-math">\(t\)</span> gives the displacement formula<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec12-3-recover-position-hparsons-01-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="displaymath process-math" id="sec12-3-recover-position-hparsons-01-5-2">
 \begin{equation*}
-\vec r(t)=\vec r_0+t\vec v_0+\int_0^t\left(\int_0^s\vec a(u)\,du\right)ds.
+\vec r(t)-\vec r_0=t\vec v_0+\int_0^t\left(\int_0^s\vec a(u)\,du\right)ds.
 \end{equation*}
 </div>
-<div class="para" id="sec12-3-recover-position-hparsons-01-5-3">The initial position locates the starting point. The term <span class="process-math">\(t\vec v_0\)</span> accounts for motion at the initial velocity, and the nested integral adds the displacement caused by acceleration. A single integral of acceleration gives the change in velocity, so a second integration is needed to obtain displacement. When acceleration varies, its effect must be accumulated by integration; multiplying its value at time <span class="process-math">\(t\)</span> by <span class="process-math">\(t\)</span> generally does not give the change in velocity.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec12-3-recover-position-hparsons-01-5-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="sec12-3-recover-position-hparsons-01-5-3">The difference <span class="process-math">\(\vec r(t)-\vec r_0\)</span> is the displacement from the starting point. The term <span class="process-math">\(t\vec v_0\)</span> accounts for motion at the initial velocity, and the nested integral adds the displacement caused by acceleration. A single integral of acceleration gives the change in velocity, so a second integration is needed to obtain displacement. When acceleration varies, its effect must be accumulated by integration; multiplying its value at time <span class="process-math">\(t\)</span> by <span class="process-math">\(t\)</span> generally does not give the change in velocity.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec12-3-recover-position-hparsons-01-5-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Solution 3.3.4.1"><a tabindex="-1" href="#sec12-3-recover-position-hparsons-01-5" title="Copy heading and permalink for Solution 3.3.4.1" aria-label="Copy heading and permalink for Solution 3.3.4.1">🔗</a></div>
 </div></details>
