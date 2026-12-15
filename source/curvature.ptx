@@ -1,0 +1,47 @@
+<section xml:id="sec-12-5-curvature-questions">
+  <title>12.5 Curvature</title>
+  <exercises xml:id="curvature-questions">
+    <introduction><p>These conceptual exercises distinguish curvature from speed and acceleration, interpret the radius of curvature, and connect a constant tangent direction with a straight path.</p></introduction>
+
+    <exercise xml:id="sec12-5-speed-curvature-mc-01" label="sec12-5-speed-curvature-mc-01">
+      <title>Exercise: Does Moving Faster Make a Path More Curved?</title>
+      <statement><p>Two particles travel around the same circle of radius <m>R\gt0</m> in the same direction. Particle A has constant speed <m>v\gt0</m>, and particle B has constant speed <m>2v</m>. A student argues that B experiences greater acceleration, so its path must have greater curvature. Which response best explains the error?</p></statement>
+      <choices randomize="yes">
+        <choice correct="yes"><statement><p>Both paths have curvature <m>1/R</m>. B's tangent direction changes faster with respect to time, but both tangent directions change at the same rate with respect to distance traveled.</p></statement><feedback><p>Correct. Curvature measures the change of unit tangent direction per unit arc length. For B, both <m>\|d\vec T/dt\|</m> and <m>ds/dt</m> double, so their quotient is unchanged. B's acceleration has four times the magnitude of A's, but the circle's geometry is the same.</p></feedback></choice>
+        <choice correct="no"><statement><p>B's curvature is twice A's because B covers twice as much distance in the same time.</p></statement><feedback><p>That compares rates with respect to time. Curvature compares turning with respect to arc length. Covering distance faster does not make the circle bend more sharply.</p></feedback></choice>
+        <choice correct="no"><statement><p>B's curvature is four times A's because its acceleration has four times the magnitude.</p></statement><feedback><p>For constant-speed circular motion, acceleration magnitude equals speed squared times curvature. Doubling speed accounts for the fourfold increase in acceleration while curvature stays fixed.</p></feedback></choice>
+        <choice correct="no"><statement><p>Both curvatures are zero because both particles have constant speed.</p></statement><feedback><p>Constant speed fixes the magnitude of velocity, not its direction. The unit tangent vector changes direction around a circle, so its curvature is positive.</p></feedback></choice>
+      </choices>
+      <hint><p>Does curvature measure change in tangent direction per second or per unit distance?</p></hint>
+    </exercise>
+
+    <exercise xml:id="sec12-5-osculating-circle-sata-01" label="sec12-5-osculating-circle-sata-01">
+      <title>Exercise: What Does the Radius of Curvature Tell Us?</title>
+      <statement><p>A smooth plane curve has positive curvature at points A and B. Its osculating circles have radii <m>2</m> meters at A and <m>5</m> meters at B. Select all statements that must be true.</p></statement>
+      <choices randomize="yes">
+        <choice correct="yes"><statement><p>The curvature is greater at A than at B.</p></statement><feedback><p>Correct. Curvature is the reciprocal of the radius of curvature: <m>\kappa_A=1/2</m> and <m>\kappa_B=1/5</m>, measured in inverse meters. The smaller osculating circle represents the sharper bend.</p></feedback></choice>
+        <choice correct="yes"><statement><p>At A, the magnitude of the change in unit tangent vector per unit arc length is <m>5/2</m> times its value at B.</p></statement><feedback><p>Correct. That magnitude is curvature. Its ratio is <m>\kappa_A/\kappa_B=(1/2)/(1/5)=5/2</m>.</p></feedback></choice>
+        <choice correct="yes"><statement><p>Each osculating circle passes through its corresponding point and shares the curve's tangent line there.</p></statement><feedback><p>Correct. At its point of contact, the osculating circle has the same tangent line and curvature as the curve, and lies on its concave side.</p></feedback></choice>
+        <choice correct="no"><statement><p>A particle traveling along the curve must move faster at A than at B.</p></statement><feedback><p>The radii describe the curve's geometry. They do not specify how quickly a particle traverses it.</p></feedback></choice>
+        <choice correct="no"><statement><p>The curve must coincide with each osculating circle throughout some interval around the corresponding point.</p></statement><feedback><p>Matching position, tangent line, and curvature at one point does not require the curve to be a circular arc nearby. Curvature can change as one moves away from that point.</p></feedback></choice>
+      </choices>
+      <hint><p>Use <m>\kappa=1/R</m> and distinguish information about the curve from information about a particle's speed.</p></hint>
+    </exercise>
+
+    <exercise xml:id="sec12-5-straight-acceleration-parsons-01" label="sec12-5-straight-acceleration-parsons-01" language="math">
+      <title>Exercise: Can Acceleration Be Nonzero When Curvature Is Zero?</title>
+      <statement><p>A particle has position <m>\vec r(t)=\langle t+t^2,0\rangle</m> for <m>t\gt0</m>. A student claims that its nonzero acceleration implies positive curvature. Arrange the blocks from top to bottom to explain why the claim is false. Leave out the two incorrect blocks.</p></statement>
+      <blocks layout="vertical" randomize="yes">
+        <block order="4"><p>Differentiating the position function gives <m>\vec r\,'(t)=\langle1+2t,0\rangle</m> and <m>\vec r\,''(t)=\langle2,0\rangle\ne\vec0</m>.</p></block>
+        <block order="7"><p>Since <m>t\gt0</m>, the velocity points in the positive horizontal direction and its magnitude is <m>\|\vec r\,'(t)\|=1+2t</m>.</p></block>
+        <block order="2"><p>Dividing that velocity by its magnitude gives the constant unit tangent vector <m>\vec T(t)=\langle1,0\rangle</m>.</p></block>
+        <block order="6"><p>Because this unit tangent vector is constant, <m>\vec T\,'(t)=\vec0</m>, so <m>\kappa=\|\vec T\,'(t)\|/\|\vec r\,'(t)\|=0</m>.</p></block>
+        <block order="1"><p>Thus the acceleration changes speed without changing direction. The path is straight, and nonzero acceleration does not imply positive curvature.</p></block>
+        <block order="5" correct="no"><p>The increasing speed makes the unit tangent vector increase in length, so the path has positive curvature.</p></block>
+        <block order="3" correct="no"><p>Since <m>\vec r\,''(t)\ne\vec0</m>, the unit tangent vector must change direction.</p></block>
+      </blocks>
+      <hint><p>Normalize the velocity before examining how its direction changes. Can a vector's magnitude change while its direction stays fixed?</p></hint>
+      <solution><p>The velocity is <m>\langle1+2t,0\rangle</m>, with positive magnitude <m>1+2t</m>, and the acceleration is <m>\langle2,0\rangle</m>. Normalizing velocity gives <m>\vec T=\langle1,0\rangle</m> throughout the interval. Hence <m>\vec T\,'=\vec0</m> and <m>\kappa=0</m>. All acceleration is along the direction of travel: the particle speeds up along a straight path. Curvature detects turning, not every change in velocity.</p></solution>
+    </exercise>
+  </exercises>
+</section>

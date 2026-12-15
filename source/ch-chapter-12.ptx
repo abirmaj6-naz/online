@@ -17,5 +17,6 @@
   <xi:include href="calculus_and_vector_valued_functions.ptx" />
   <xi:include href="the_calculus_of_motion.ptx" />
   <xi:include href="unit_tangent_and_normal_vectors.ptx" />
+  <xi:include href="curvature.ptx" />
 </chapter>
 
