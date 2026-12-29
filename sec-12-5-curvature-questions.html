@@ -404,12 +404,15 @@ eBookConfig.enable_chatcodes =  false;
 <script type="text/javascript">
 (() => {
   'use strict';
-  const widgetId = 'rs-sec12-3-same-path-open-01';
+  [
+    {widgetId: 'rs-sec12-3-same-path-open-01', responseCount: 9},
+    {widgetId: 'rs-sec12-5-curvature-matching-01', responseCount: 8}
+  ].forEach(({widgetId, responseCount}) => {
   function shuffleResponses() {
     const root = document.getElementById(widgetId);
     if (!root) return false;
     const responses = Array.from(root.querySelectorAll('.response[id^="' + widgetId + '_drop"]'));
-    if (responses.length !== 9 || !root.querySelector('button.drag-reset')) return false;
+    if (responses.length !== responseCount || !root.querySelector('button.drag-reset')) return false;
     const parent = responses[0].parentElement;
     if (!responses.every(node => node.parentElement === parent)) return false;
     const shuffled = responses.slice();
@@ -441,6 +444,7 @@ eBookConfig.enable_chatcodes =  false;
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initialize, {once: true});
   else initialize();
+  });
 })();
 </script>
 </body>
