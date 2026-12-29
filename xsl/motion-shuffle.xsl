@@ -1,17 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <xsl:stylesheet version="1.0" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
   <xsl:import href="./core/pretext-html.xsl"/>
-  <!-- Shuffle only the response column in 12.3, exercise 3. -->
+  <!-- Shuffle response columns in 12.3 exercise 3 and 12.5 exercise 4. -->
   <xsl:template name="extra-js-footer">
     <script type="text/javascript"><xsl:text><![CDATA[
 (() => {
   'use strict';
-  const widgetId = 'rs-sec12-3-same-path-open-01';
+  [
+    {widgetId: 'rs-sec12-3-same-path-open-01', responseCount: 9},
+    {widgetId: 'rs-sec12-5-curvature-matching-01', responseCount: 8}
+  ].forEach(({widgetId, responseCount}) => {
   function shuffleResponses() {
     const root = document.getElementById(widgetId);
     if (!root) return false;
     const responses = Array.from(root.querySelectorAll('.response[id^="' + widgetId + '_drop"]'));
-    if (responses.length !== 9 || !root.querySelector('button.drag-reset')) return false;
+    if (responses.length !== responseCount || !root.querySelector('button.drag-reset')) return false;
     const parent = responses[0].parentElement;
     if (!responses.every(node => node.parentElement === parent)) return false;
     const shuffled = responses.slice();
@@ -43,6 +46,7 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initialize, {once: true});
   else initialize();
+  });
 })();
 ]]></xsl:text></script>
   </xsl:template>
